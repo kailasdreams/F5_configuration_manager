@@ -3,5 +3,5 @@ flask-cors==4.0.0
 requests==2.31.0
 f5-sdk==3.0.21
 python-dotenv==1.0.0
-werkzeug==3.0.1
+werkzeug==3.1.5
 
